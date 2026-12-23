@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi all, I'm IvorySpark99 🚀
 
-<!--
-**IvorySpark99/IvorySpark99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Talk is cheap, show me the code. Frontend developer.
 
-Here are some ideas to get you started:
+> Hi all. Web developer, HTML & CSS enjoyer. Enjoys calligraphy. 🛰️ 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a frontend developer. Terminal dweller. Based in Edinburgh, United Kingdom.
+
+**What do you work with?**
+`Rust & Linux` · `Elixir` · `OCaml` · `TypeScript` · `TypeScript & React` · `Swift & iOS` · `SQL & PostgreSQL`.
+
+**Any fun fact?**
+I once fixed a bug by deleting code.
+
+_Always happy to talk shop._
